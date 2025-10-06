@@ -5,7 +5,10 @@
 <br>
 
 <hr>
-<h5>I'm Yasin, Full stack web developer who Interested in the field of programming and technology. Eager to create new projects. In love with Linux and the world of open source and the world of the web.</h5>
+<h5>
+I love open source, Linux, and crafting modern frontend experiences.
+Constantly learning and creating better software.
+</h5>
 <hr>
 
 ## Connect with me  
@@ -35,7 +38,14 @@
 
 
 ## GitHub Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YasinDehfuli&hide_border=false&theme=transparent&layout=compact" align="center" /></div>
+<div align="center">
+<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=110921275" target="_blank" style="display: block" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=110921275&image_size=auto&color_scheme=dark" width="771" height="auto">
+    <img alt="Dashboard stats of @YasinDehfuli" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=110921275&image_size=auto&color_scheme=light" width="771" height="auto">
+  </picture>
+</a>
+</div>
 
 <div align="right">
 
